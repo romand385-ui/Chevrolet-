@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oswaldo Román Chevrolet</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: #000;
+      position: sticky;
+      top: 0;
+    }
+
+    nav img {
+      width: 100px;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to bottom, #000, #0a0a0a);
+    }
+
+    h1 {
+      font-size: 3rem;
+    }
+
+    .btn {
+      padding: 14px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      margin: 10px;
+      display: inline-block;
+    }
+
+    .whatsapp {
+      background: #25D366;
+      color: #fff;
+    }
+
+    .section {
+      padding: 40px 20px;
+    }
+
+    .section h2 {
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .tag {
+      background: gold;
+      color: #000;
+      padding: 3px 8px;
+      font-size: 12px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #222;
+      color: #777;
+    }
+
+    .floating {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      padding: 15px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Chevrolet_logo.png">
+  <div>
+    <a href="#">Inicio</a>
+    <a href="#">Modelos</a>
+    <a href="#">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <h1>Estrena tu Chevrolet</h1>
+  <p>Entrega inmediata en San Cristóbal</p>
+
+  <a class="btn whatsapp" href="https://wa.me/5219671385373?text=Hola,%20quiero%20información">
+    Cotizar por WhatsApp
+  </a>
+</header>
+
+<!-- AUTOS DE ENTRADA -->
+<section class="section">
+  <h2>Autos</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-content">
+        <span class="tag">Más vendido</span>
+        <h3>Onix 2026</h3>
+        <p>Gran rendimiento y tecnología</p>
+        <a class="btn whatsapp" href="https://wa.me/5219671385373?text=Onix">Cotizar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-content">
+        <h3>Aveo 2026</h3>
+        <p>Económico y confiable</p>
+        <a class="btn whatsapp" href="https://wa.me/5219671385373?text=Aveo">Cotizar</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SUV -->
+<section class="section">
+  <h2>SUV</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-content">
+        <span class="tag">Nuevo</span>
+        <h3>Trax 2026</h3>
+        <p>Diseño moderno</p>
+        <a class="btn whatsapp" href="https://wa.me/5219671385373?text=Trax">Cotizar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-content">
+        <h3>Tracker 2026</h3>
+        <p>SUV equipada</p>
+        <a class="btn whatsapp" href="https://wa.me/5219671385373?text=Tracker">Cotizar</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PICKUPS -->
+<section class="section">
+  <h2>Pickups</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-content">
+        <span class="tag">Trabajo</span>
+        <h3>Tornado 2026</h3>
+        <p>Ideal para negocio</p>
+        <a class="btn whatsapp" href="https://wa.me/5219671385373?text=Tornado">Cotizar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-content">
+        <span class="tag">Premium</span>
+        <h3>Cheyenne 2026</h3>
+        <p>Lujo y potencia</p>
+        <a class="btn whatsapp" href="https://wa.me/5219671385373?text=Cheyenne">Cotizar</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Oswaldo Román Chevrolet San Cristóbal
+</footer>
+
+<a class="floating" href="https://wa.me/5219671385373">💬</a>
+
+</body>
+</html>
